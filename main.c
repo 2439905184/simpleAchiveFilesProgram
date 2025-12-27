@@ -19,7 +19,7 @@ struct FileHeader
 struct FileIndex
 {
     char name[256]; // 文件名
-    long offset;    // 文件数据偏移
+    long offset;    // 每个文件相对于数据区起始位置的偏移
     long size;      // 文件大小
 };
 
